@@ -1,0 +1,6 @@
+[
+  {"id": "e4d3c2b1-1111-4444-8888-000000000001", "name": "Alice Johnson", "role": "TCP", "availability": true},
+  {"id": "e4d3c2b1-1111-4444-8888-000000000002", "name": "Bob Smith", "role": "LCT", "availability": true},
+  {"id": "e4d3c2b1-1111-4444-8888-000000000003", "name": "Charlie Davis", "role": "Supervisor", "availability": false},
+  {"id": "e4d3c2b1-1111-4444-8888-000000000004", "name": "Diana Evans", "role": "TCP", "availability": true}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "j9a8b7c6-2222-4444-8888-000000000001", "name": "Morning Shift", "startTime": "08:00", "endTime": "12:00"},
+  {"id": "j9a8b7c6-2222-4444-8888-000000000002", "name": "Afternoon Shift", "startTime": "13:00", "endTime": "17:00"},
+  {"id": "j9a8b7c6-2222-4444-8888-000000000003", "name": "Full Day Guard", "startTime": "09:00", "endTime": "17:00"},
+  {"id": "j9a8b7c6-2222-4444-8888-000000000004", "name": "Night Shift", "startTime": "18:00", "endTime": "22:00"}
+]
